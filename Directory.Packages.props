@@ -3,7 +3,7 @@
         <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     </PropertyGroup>
     <ItemGroup>
-        <PackageVersion Include="Akka.Hosting" Version="1.5.40"/>
+        <PackageVersion Include="Akka.Hosting" Version="1.5.68"/>
         <PackageVersion Include="Microsoft.Extensions.Hosting" Version="8.0.0"/>
     </ItemGroup>
     <!-- dependencies -->
